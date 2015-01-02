@@ -4,4 +4,4 @@ This wiki is made for collaborative usage, and we'll gratefully accept any good 
 
 ## Pages
 
-* Setting up mingw and cmake
+* [[Setting up mingw and cmake]]
