@@ -38,7 +38,7 @@ For command line help, type :<br>
 $.\b2 --help<br>
 You can check getting started guide :<br>
 http://boost.org/more/getting_started/windows.html<br>
-And Boost.Build documentation:<br>
+And Boost.Build documentation :<br>
 http://www.boost.org/boost-build2/doc/html/index.html
 
 When you know what you want, type :<br>
@@ -82,4 +82,4 @@ Make sure to add CMake to the system PATH while installing.<br>
 If you are not given this option, do it yourself.
 
 You can now build makefiles for MinGW from CMakeLists.txt with :<br>
-$ cmake ./ -G"MinGW Makefiles"
+$ cmake . -G"MinGW Makefiles"
