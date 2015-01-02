@@ -82,10 +82,3 @@ If you are not given this option, do it yourself.
 
 You can now build makefiles for MinGW from CMakeLists.txt with :<br>
 $ cmake ./ -G"MinGW Makefiles"
-
-To build MiraiProject lib. We recommand you to modify your CMakeCache.txt like that :<br>
-Set <br>
-* CMAKE_CXX_FLAGS:STRING=-pedantic -pedantic-errors -Wall -Wextra -Wold-style-cast -Woverloaded-virtual -Wfloat-equal -Wwrite-strings -Wpointer-arith -Wcast-qual -Wcast-align -Wconversion -Wshadow -Wredundant-decls -Wdouble-promotion -Winit-self -Wswitch-default -Wswitch-enum -Wundef -Wlogical-op -Winline -std=c++11
-* CMAKE_CXX_FLAGS_DEBUG:STRING=-g<br>
-* CMAKE_CXX_FLAGS_RELEASE:STRING=-s -O2<br>
-* CMAKE_CXX_FLAGS_MINSIZEREL:STRING=-s -Os<br>
