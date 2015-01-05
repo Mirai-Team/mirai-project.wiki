@@ -44,8 +44,8 @@ http://www.boost.org/boost-build2/doc/html/index.html
 When you know what you want, type :<br>
 $ b2 (args)<br>
 For example :<br>
-$ b2 toolset=gcc variant=release link=shared --with-system --with-filesystem
-To get system and filesystem modules into shared release lib.
+$ b2 toolset=gcc variant=release link=shared --with-system --with-filesystem --with-thread
+To get system,filesystem and thread modules into shared release lib.
 
 If everything is ok, you'll see something like :<br>
 "The Boost C++ Libraries were successfully built!"<br>
