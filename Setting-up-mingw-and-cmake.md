@@ -80,6 +80,3 @@ http://www.cmake.org/cmake/resources/software.html <br>
 
 Make sure to add CMake to the system PATH while installing.<br>
 If you are not given this option, do it yourself.
-
-You can now build makefiles for MinGW from CMakeLists.txt with :<br>
-$ cmake . -G"MinGW Makefiles"
